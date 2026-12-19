@@ -12,8 +12,23 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 
 ## 🧾 Program
 
-Add code here
+```
+import numpy as np
+a=np.array(eval(input()))
+b=np.array(eval(input()))
+print('Printing Original array')
+print(a)
+print('Array after deleting column 2 on axis 1')
+c=np.delete(a,1,axis=1)
+print(c)
+print('Array after inserting column 2 on axis 1')
+d=np.insert(c,1,b,axis=1)
+print(d)
+```
+
 
 ## Output
+<img width="937" height="690" alt="image" src="https://github.com/user-attachments/assets/e696cfa5-0dc0-4e08-ba80-e411b5722e61" />
 
 ## Result
+The program has been verified
